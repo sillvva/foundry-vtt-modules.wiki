@@ -2,3 +2,4 @@
 * Installation Instructions
 * Beyond Importer
 * FVTT Enhancement Suite
+  * Macros
