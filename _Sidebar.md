@@ -4,7 +4,7 @@
   * [Repository](https://github.com/sillvva/foundry-vtt-modules/tree/master/ddb-importer)
   * [Download](https://github.com/sillvva/foundry-vtt-modules/raw/master/ddb-importer/ddb-importer.zip)
 * FVTT Enhancement Suite
-  * [Repository]()
+  * [Repository]((https://github.com/sillvva/foundry-vtt-modules/tree/master/fvtt-enhancement-suite)
   * Download
   * [API Hooks](https://github.com/sillvva/foundry-vtt-modules/wiki/API-Hooks)
   * [Macros](https://github.com/sillvva/foundry-vtt-modules/wiki/Macros)
