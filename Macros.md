@@ -4,6 +4,8 @@
 
 * [Custom Chat Macros](https://github.com/sillvva/foundry-vtt-modules/wiki/Macros#custom-chat-macros)
   * [Actor Attributes](https://github.com/sillvva/foundry-vtt-modules/wiki/Macros#actor-attributes)
+  * [User Input Prompts](https://github.com/sillvva/foundry-vtt-modules/wiki/Macros#user-input-prompts)
+  * [Inline Dice Rolls and Math](https://github.com/sillvva/foundry-vtt-modules/wiki/Macros#inline-dice-rolls-and-math)
 
 ## Custom Chat Macros
 
@@ -91,7 +93,7 @@ Actor data can be included in a chat macro by enclosing one of the following att
 * `xp.max`
 * `xp`
 
-#### Inline Prompts
+### User Input Prompts
 
 Parse a message for input requests. Prompt tags with the same query will only prompt once and use the same value each additional time the query is requested.
 
@@ -131,7 +133,7 @@ Parse a message for input requests. Prompt tags with the same query will only pr
 ?{Query}
 ```
 
-#### Inline Dice Rolls and Math
+### Inline Dice Rolls and Math
 
 Inline dice rolls are also supported. The math formula parser allows formats supported by [mathjs.org](http://mathjs.org/). Here are a few examples:
 
