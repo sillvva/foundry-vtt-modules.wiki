@@ -1,4 +1,4 @@
-* What is this?
+* [What is this?](https://github.com/sillvva/foundry-vtt-modules/wiki)
 * Installation Instructions
 * Beyond Importer
 * FVTT Enhancement Suite
