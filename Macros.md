@@ -7,7 +7,7 @@
 
 ## Custom Chat Macros
 
-#### Actor attributes
+### Actor attributes
 
 Chat macros support actor data and inline dice rolls.
 
