@@ -220,9 +220,9 @@ Here are a few more examples:
 
 // This is best used as an HTML class to add a style
 // example: 
-<span class="normal @{atk1|crit|1|20}">[[@atk1:1d20+5]]</span>
-// result if critical: <span class="normal crit">25</span>
-// result if not: <span class="normal ">24</span>
+<span class="normal-roll @{atk1|crit|1|20}">[[@atk1:1d20+5]]</span>
+// result if critical: <span class="normal-roll crit">25</span>
+// result if not: <span class="normal-roll ">24</span>
 ```
 
 <caption>Determine if the roll of a specific dice reference was a fumble</caption>
@@ -239,7 +239,7 @@ Here are a few more examples:
 
 // This is best used as an HTML class to add a style
 // example: 
-<span class="normal @{atk1|fumble|1}">[[@atk1:1d20+5]]</span>
-// result if fumble: <span class="normal fumble">6</span>
-// result if not: <span class="normal ">12</span>
+<span class="normal-roll @{atk1|fumble|1}">[[@atk1:1d20+5]]</span>
+// result if fumble: <span class="normal-roll fumble">6</span>
+// result if not: <span class="normal-roll ">12</span>
 ```
