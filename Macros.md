@@ -1,5 +1,3 @@
-# Macros
-
 ## Table of Contents
 
 * [Custom Chat Macros](https://github.com/sillvva/foundry-vtt-modules/wiki/Macros#custom-chat-macros)
