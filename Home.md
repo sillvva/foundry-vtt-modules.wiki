@@ -9,8 +9,4 @@ This is a repository collection of modules for the [Foundry Virtual Tabletop](ht
 
 ## To-Do
 
-* Macros
-  * Ability checks
-  * Roll references
-  * Critical checks
-* Create download for the Enhancement Suite
+See my to-do items here: [Work Boards](https://github.com/sillvva/foundry-vtt-modules/projects/1)
