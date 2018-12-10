@@ -106,38 +106,48 @@ Parse a message for input requests. Prompt tags with the same query will only pr
 <caption>Dropdown examples</caption>
 
 ```
-?{Query|option 1 label,option 1 value|option 2 label,option 2 value|...}
-?{[list]Query|option 1 label,option 1 value|option 2 label,option 2 value|...}
+?{Query|option 1,value 1|option 2,value 1|...}
+?{[list]Query|option 1,value 1|option 2,value 1|...}
 ```
 
 <caption>Radio button example</caption>
 
 ```
-?{[radio]Query|option 1 label,option 1 value|option 2 label,option 2 value|...}
+?{[radio]Query|option 1,value 1|option 2,value 1|...}
 ```
 
 <caption>Checkbox examples</caption>
 
 ```
 // A normal example. Returns a comma-separated list of selected options
-?{[checkbox]Query|option 1 label,option 1 value|option 2 label,option 2 value|...}
+?{[checkbox]Query|option 1,value 1|option 2,value 1|...}
 // The delimiter that separates the selected options can be specified
-?{[checkbox|+]Query|option 1 label,option 1 value|option 2 label,option 2 value|...}
+?{[checkbox|+]Query|option 1,value 1|option 2,value 1|...}
 // Or it can be removed
-?{[checkbox|]Query|option 1 label,option 1 value|option 2 label,option 2 value|...}
+?{[checkbox|]Query|option 1,value 1|option 2,value 1|...}
+```
 
-// A selected option can be referenced again later. 
-// Returns "option 1 value" if option 1 was selected.
-?{:option 1 label}
+<caption>Prompt options can have multiple values. When this happens, only the first value will be shown when selected. All values of selected options are stored and can be recalled in other places. See below</caption>
+
+```
+?{[checkbox]Query|option 1,value 1,value 2|option 2,value 1|...}
 ```
 
 <caption>Repeating a query to get the same value multiple times</caption>
 
 ```
  // prompts for a dropdown input
-?{Query|option 1 label,option 1 value|option 2 label,option 2 value|...}
+?{Query|option 1,value 1|option 2,value 1|...}
  // identical query retrieves original response
 ?{Query}
+```
+<caption>Selected options can be referenced later. If the option was not selected, a blank string is returned instead.</caption>
+
+```
+?{:option 1} // first value of "option 1"
+?{:option 1|1} // first value of "option 1"
+?{:option 1|2} // second value of "option 1"
+...
 ```
 
 ### Inline Dice Rolls and Math
