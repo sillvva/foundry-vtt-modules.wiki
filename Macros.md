@@ -4,6 +4,8 @@
   * [Actor Attributes](https://github.com/sillvva/foundry-vtt-modules/wiki/Macros#actor-attributes)
   * [User Input Prompts](https://github.com/sillvva/foundry-vtt-modules/wiki/Macros#user-input-prompts)
   * [Inline Dice Rolls and Math](https://github.com/sillvva/foundry-vtt-modules/wiki/Macros#inline-dice-rolls-and-math)
+  * Examples:
+    * [Eldritch Blast for a Hexblade](https://github.com/sillvva/foundry-vtt-modules/wiki/Macros#eldritch-blast-for-a-hexblade)
 
 ## Custom Chat Macros
 
@@ -252,4 +254,41 @@ Here are a few more examples:
 <span class="normal-roll @{atk1|fumble|1}">[[@atk1:1d20+5]]</span>
 // result if fumble: <span class="normal-roll fumble">6</span>
 // result if not: <span class="normal-roll ">12</span>
+```
+
+## Examples
+
+### Eldritch Blast for a Hexblade
+
+```html
+<details>
+    <summary><a style="color: #A00; font-size: 1.25em;">Eldritch Blast</a></summary>
+    <table style="margin: 2px 0px; border: 1px solid #333; width: 100%; border-spacing: 0; border-collapse: collapse; background-color: #DDD;">
+        <tr><td colspan="2"><i>Evocation cantrip</i></td></tr>
+        <tr>
+            <td><strong>Casting Time</strong></td>
+            <td>1 action</td>
+        </tr>
+        <tr>
+            <td><strong>Range</strong></td>
+            <td>120 feet</td>
+        </tr>
+        <tr>
+            <td><strong>Components</strong></td>
+            <td>V S</td>
+        </tr>
+        <tr>
+            <td><strong>Duration</strong></td>
+            <td>Instantaneous</td>
+        </tr>
+    </table>
+</details>
+<p><strong>Attack:</strong> <span class="normal-roll @{atk1|crit|1|?{:Hexblade's Curse|2}} @{atk1|fumble|1}">[[@atk1:1d20+{{prof}}+{{cha.mod}}]]</span> | <span class="normal-roll @{atk2|crit|1|?{:Hexblade's Curse|2}} @{atk1|fumble|1}">[[@atk2:1d20+{{prof}}+{{cha.mod}}]]</span> vs AC</p>
+<p><strong>Hit:</strong> [[1d10]] force damage</p>
+?{[checkbox|]Damage Bonuses|Hexblade's Curse,<p><strong>Hexblade's Curse:</strong> {{prof}} necrotic damage</p>,19|Hex,<p><strong>Hex:</strong> [[1d6]] necrotic damage</p>}
+<details class="normal-roll @{atk1|crit|1|?{:Hexblade's Curse|2}} @{atk2|crit|1|?{:Hexblade's Curse|2}}">
+    <summary><a>Critical Hit</a></summary>
+    <p>[[1d10]] force damage</p>
+    ?{:Hex}
+</details>
 ```
