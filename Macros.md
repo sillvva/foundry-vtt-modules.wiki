@@ -211,15 +211,16 @@ Here are a few more examples:
 @{id|crit|dieRef|critRange}
 // dieRef = the die reference #
 // critRange = the critical range of the die roll
-// example: 
-[[@atk:1d20+1d4+5]] (attack with bless)
+// example: (attack with bless)
+[[@atk:1d20+1d4+5]]
 // 1 (dieRef) = first die (1d20)
 // 2 (dieRef) = second die (1d4)
 @{atk|crit|1|20}
 // If the first die result was 20, it returns: "crit"
 
 // This is best used as an HTML class to add a style
-// example: <span class="@{atk1|crit|1|20}">[[@atk1:1d20+5]]</span>
+// example: 
+<span class="@{atk1|crit|1|20}">[[@atk1:1d20+5]]</span>
 // result if critical: <span class="crit">25</span>
 // result if not: <span class="">24</span>
 ```
