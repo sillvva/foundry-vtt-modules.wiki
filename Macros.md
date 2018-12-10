@@ -239,7 +239,7 @@ Here are a few more examples:
 
 // This is best used as an HTML class to add a style
 // example: 
-<span class="@{atk1|fumble|1|20}">[[@atk1:1d20+5]]</span>
+<span class="@{atk1|fumble|1}">[[@atk1:1d20+5]]</span>
 // result if fumble: <span class="fumble">6</span>
 // result if not: <span class="">12</span>
 ```
