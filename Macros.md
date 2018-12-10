@@ -126,7 +126,8 @@ Parse a message for input requests. Prompt tags with the same query will only pr
 // Or it can be removed
 ?{[checkbox|]Query|option 1 label,option 1 value|option 2 label,option 2 value|...}
 
-// A selected option can be referenced again later. Returns "option 1 value" if option 1 was selected.
+// A selected option can be referenced again later. 
+// Returns "option 1 value" if option 1 was selected.
 ?{:option 1 label}
 ```
 
