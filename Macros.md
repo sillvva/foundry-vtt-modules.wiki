@@ -191,3 +191,34 @@ Here are a few more examples:
 ```
 [[<<ceil(5/2)>>d6]]
 ```
+
+<caption>Roll results can be referenced again</caption>
+
+```
+// Create an identifier for a roll
+[[@id:1d20]]
+```
+```
+// Reference the roll to repeat the result
+@{id}
+// or
+@{id|result}
+```
+
+<caption>Determine if the roll of a specific dice reference was critical</caption>
+
+```
+@{id|crit|dieRef|critRange}
+// dieRef = the die reference #
+// critRange = the critical range of the die roll
+// example: [[@atk:1d20+1d4+5]] (attack with bless)
+// 1 = first die (1d20)
+// 2 = second die (1d4)
+// @{atk|crit|1|20}
+// If the first die result was 20, it returns: "crit"
+
+// This is best used as an HTML class to add a style
+// example: <span class="@{atk1|crit|1|20}">[[@atk1:1d20+5]]</span>
+// result if critical: <span class="crit">25</span>
+// result if not: <span class="">24</span>
+```
