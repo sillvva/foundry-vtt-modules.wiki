@@ -6,6 +6,7 @@
 * FVTT Enhancement Suite
   * [Repository]()
   * Download
+  * [API Hooks](https://github.com/sillvva/foundry-vtt-modules/wiki/API-Hooks)
   * [Macros](https://github.com/sillvva/foundry-vtt-modules/wiki/Macros)
     * [Custom Chat Macros](https://github.com/sillvva/foundry-vtt-modules/wiki/Macros#custom-chat-macros)
       * [Actor Attributes](https://github.com/sillvva/foundry-vtt-modules/wiki/Macros#actor-attributes)
