@@ -1,5 +1,5 @@
 * [What is this?](https://github.com/sillvva/foundry-vtt-modules/wiki)
-* Installation Instructions
+* [Installation Instructions](https://github.com/sillvva/foundry-vtt-modules/wiki/Module-Installation-Instructions)
 * Beyond Importer
 * FVTT Enhancement Suite
   * Macros
