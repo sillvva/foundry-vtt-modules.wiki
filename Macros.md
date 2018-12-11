@@ -260,6 +260,12 @@ Here are a few more examples:
 
 ### Eldritch Blast for a Hexblade
 
+In this example, the attacks are identified as `atk1` and `atk2`. Those are checked for critical or fumble status to add a class to the attack rolls and to the critical details.
+
+The user is prompted for whether any additional damage bonuses apply, including Hexblade's Curse and Hex. Hexblade's Curse has two values: the extra damage and the critical range. The critical range is used for determining the critical status of the attack rolls.
+
+The damage rolls are surrounded in the blocks `<normaldamage>` and `<criticaldamage>` while the card itself has the class `damage-card`. What this does is gives the chat message a context menu allowing the application of the damage or healing to tokens. If the `<details>` block of the critical damage section is both present and open it will also apply the critical damage. If it is absent or closed, the critical damage will not apply.
+
 ```html
 <div class="dnd5e chat-card damage-card">
   <div class="card-header">
@@ -292,7 +298,7 @@ Here are a few more examples:
       <p><strong>Hit:</strong> [[1d10]] force damage</p>
       ?{[checkbox|]Damage Bonuses|Hexblade's Curse,<p><strong>Hexblade's Curse:</strong> {{prof}} necrotic damage</p>,19|Hex,<p><strong>Hex:</strong> [[1d6]] necrotic damage</p>}
     </normaldamage>
-    <details class="normal-roll @{atk1|crit|1|?{:Hexblade's Curse|2}} @{atk2|crit|1|?{:Hexblade's Curse|2}}" open>
+    <details class="normal-roll @{atk1|crit|1|?{:Hexblade's Curse|2}} @{atk2|crit|1|?{:Hexblade's Curse|2}}">
       <summary><a>Critical Hit</a></summary>
       <criticaldamage>
         <p>[[1d10]] force damage</p>
