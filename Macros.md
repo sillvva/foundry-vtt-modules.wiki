@@ -264,7 +264,7 @@ In this example, the attacks are identified as `atk1` and `atk2`. Those are chec
 
 The user is prompted for whether any additional damage bonuses apply, including Hexblade's Curse and Hex. Hexblade's Curse has two values: the extra damage and the critical range. The critical range is used for determining the critical status of the attack rolls.
 
-The damage rolls are surrounded in the blocks `<normaldamage>` and `<criticaldamage>` while the card itself has the class `damage-card`. What this does is gives the chat message a context menu allowing the application of the damage or healing to tokens. If the `<details>` block of the critical damage section is both present and open it will also apply the critical damage. If it is absent or closed, the critical damage will not apply.
+The damage rolls are surrounded in the blocks `<normaldamage>` and `<criticaldamage>` while the card itself has the class `damage-card`. What this does is gives the chat message a context menu allowing the application of the damage or healing to tokens. If the `<details>` block of the critical damage section is both present and open it will also apply the critical damage. If it is absent or closed, the critical damage will not apply. The critical `<details>` block will only be present if it has the `crit` class, which is applied if either `atk1` or `atk2` is critical.
 
 ```html
 <div class="dnd5e chat-card damage-card">
