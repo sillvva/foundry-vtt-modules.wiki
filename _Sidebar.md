@@ -12,3 +12,4 @@
       * [Actor Attributes](https://github.com/sillvva/foundry-vtt-modules/wiki/Macros#actor-attributes)
       * [User Input Prompts](https://github.com/sillvva/foundry-vtt-modules/wiki/Macros#user-input-prompts)
       * [Dice Rolls/Math](https://github.com/sillvva/foundry-vtt-modules/wiki/Macros#inline-dice-rolls-and-math)
+      * [Examples](https://github.com/sillvva/foundry-vtt-modules/wiki/Macros#examples)
