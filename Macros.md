@@ -166,7 +166,7 @@ Inline dice rolls like this will have a tooltip on the roll to view the formula.
 Alternatively, these formulas can be used in roll commands.
 
 ```
-/roll <<ceil({{level}}/2)>>d6
+/roll [[ceil({{level}}/2)]]d6
 Output: /roll 3d6
 ```
 
@@ -183,13 +183,13 @@ Here are a few more examples:
 <caption>And math:</caption>
 
 ```
-<<ceil(5/2)>>
+[[ceil(5/2)]]
 ```
 
 <caption>And unit conversions:</caption>
 
 ```
-<<10ft to m>>
+[[10ft to m]]
 ```
 
 <caption>**Note:** This does not work.</caption>
@@ -201,7 +201,7 @@ Here are a few more examples:
 <caption>This does:</caption>
 
 ```
-[[<<ceil(5/2)>>d6]]
+[[[[ceil(5/2)]]d6]]
 ```
 
 <caption>Roll results can be referenced again</caption>
