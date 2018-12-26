@@ -186,7 +186,7 @@ Here are a few more examples:
 [[ceil(5/2)]]
 ```
 
-<caption>**Note:** This does not work.</caption>
+<caption><strong>Note:</strong> This does not work.</caption>
 
 ```
 [[ceil(5/2)d6]]
