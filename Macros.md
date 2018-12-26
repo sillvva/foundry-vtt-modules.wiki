@@ -186,12 +186,6 @@ Here are a few more examples:
 [[ceil(5/2)]]
 ```
 
-<caption>And unit conversions:</caption>
-
-```
-[[10ft to m]]
-```
-
 <caption>**Note:** This does not work.</caption>
 
 ```
